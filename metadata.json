@@ -1,0 +1,6 @@
+{
+  "name": "SNAPSPACE",
+  "description": "Your personal digital photobooth, live motion capture, themed layout studio, and print-ready photo strip maker.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
